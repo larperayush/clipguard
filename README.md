@@ -9,6 +9,8 @@
 [![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/)
 
+📘 **[Read the Beginner-Friendly User Manual & Architecture Guide (PDF)](./ClipGuard_Manual.pdf)**
+
 </div>
 
 ---
